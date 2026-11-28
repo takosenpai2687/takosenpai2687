@@ -8,7 +8,7 @@
 
 📓 My Chinese [Blog](https://takosenpai2687.github.io/)
 
-【自用】[日语学习小网站](https://tako-jp.netlify.app/) （🚧 _Work in Progress_）
+【自用】[日语学习小网站](https://tako-jp.netlify.app/) 
 
 (ง๑ •̀_•́)ง 
 
