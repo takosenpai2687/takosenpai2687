@@ -1,13 +1,17 @@
 <img width="100%" src="./assets/tako.svg" alt="🐙 Tako Senpai — Casual web developer. Coding for fun.">
 
 <p align="center">
-  🌳 Knows how to invert a binary tree &nbsp; (ง๑ •̀_•́)ง
+  🌳 <em>Knows how to invert a binary tree</em> &nbsp; (ง๑&nbsp;•̀_•́)ง
 </p>
 
 <p align="center">
-  🐙 Creator of <a href="https://tako-tako.netlify.app/"><strong>TakoTako</strong></a> — A tool for games I play regularly (🚧 <em>Work in Progress</em>).
-  <br>
-  📓 My Chinese <a href="https://takosenpai2687.github.io/">Blog</a> &nbsp; · &nbsp; 【自用】<a href="https://tako-jp.netlify.app/">日语学习小网站</a>
+  🚧 Building <a href="https://tako-tako.netlify.app/"><strong>TakoTako</strong></a> for the games I play.
+</p>
+
+<p align="center">
+  📓&nbsp;<a href="https://takosenpai2687.github.io/"><strong>中文博客</strong></a>
+  &nbsp; · &nbsp;
+  📚&nbsp;<a href="https://tako-jp.netlify.app/"><strong>日语学习小站</strong></a><sub>（自用）</sub>
 </p>
 
 <table width="100%">
