@@ -14,10 +14,11 @@
   📚&nbsp;<a href="https://tako-jp.netlify.app/"><strong>日语学习小站</strong></a><sub>（自用）</sub>
 </p>
 
-<table width="100%">
+<div align="center">
+<table>
   <tr>
     <td align="center">💰&nbsp;创收<br>★★★★★</td>
-    <td width="100%" align="center">
+    <td width="1200" align="center">
       <img height="24" alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB">
       <img height="24" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-237A59?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white">
       <img height="24" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
@@ -27,7 +28,7 @@
   </tr>
   <tr>
     <td align="center">🍚&nbsp;吃饭<br>★★★★☆</td>
-    <td width="100%" align="center">
+    <td width="1200" align="center">
       <img height="24" alt="Java" src="https://img.shields.io/badge/Java-BD510A?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
       <img height="24" alt="Spring" src="https://img.shields.io/badge/Spring-408328?style=flat-square&amp;logo=spring&amp;logoColor=white">
       <img height="24" alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=mysql&amp;logoColor=white">
@@ -38,7 +39,7 @@
   </tr>
   <tr>
     <td align="center">🏄&nbsp;划水<br>★★★☆☆</td>
-    <td width="100%" align="center">
+    <td width="1200" align="center">
       <img height="24" alt="Python" src="https://img.shields.io/badge/Python-306998?style=flat-square&amp;logo=python&amp;logoColor=FFD43B">
       <img height="24" alt="Aliyun" src="https://img.shields.io/badge/Aliyun-D64400?style=flat-square&amp;logo=alibabacloud&amp;logoColor=white">
       <img height="24" alt="Cloudflare R2" src="https://img.shields.io/badge/Cloudflare_R2-E85D04?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">
@@ -47,7 +48,7 @@
   </tr>
   <tr>
     <td align="center">🌀&nbsp;抽象<br>★★☆☆☆</td>
-    <td width="100%" align="center">
+    <td width="1200" align="center">
       <img height="24" alt="Three.js" src="https://img.shields.io/badge/Three.js-111111?style=flat-square&amp;logo=threedotjs&amp;logoColor=white">
       <img height="24" alt="Unity" src="https://img.shields.io/badge/Unity-41454A?style=flat-square&amp;logo=unity&amp;logoColor=white">
       <img height="24" alt="Unreal Engine" src="https://img.shields.io/badge/Unreal_Engine-12213B?style=flat-square&amp;logo=unrealengine&amp;logoColor=white">
@@ -56,6 +57,7 @@
     </td>
   </tr>
 </table>
+</div>
 
 <p align="center">
   <a href="https://github-stats-extended.vercel.app/api?username=takosenpai2687&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=00000000&amp;title_color=087e80&amp;icon_color=ef725f&amp;text_color=405973&amp;hide_border=true&amp;border_radius=14"><picture>
