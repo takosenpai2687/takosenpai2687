@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="23" viewBox="0 0 96 23">
+  <title>3 / 5</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .glint { animation: twinkle 8s 2.8s ease-in-out infinite }
+    }
+    @keyframes twinkle {
+      0%, 14%, 100% { opacity: 0; transform: scale(.3) }
+      7% { opacity: 1; transform: scale(1.2) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="gold" x2=".25" y2="1">
+      <stop stop-color="#fff19a"/>
+      <stop offset=".55" stop-color="#ffcb42"/>
+      <stop offset="1" stop-color="#ff962c"/>
+    </linearGradient>
+    <path id="star" stroke-linejoin="round" stroke-width="1.25"
+          d="M0-8 2.5-2.8 8-2 4 2 5 7 0 4.4-5 7-4 2-8-2-2.5-2.8Z"/>
+  </defs>
+  <use xlink:href="#star" x="10" y="12" fill="url(#gold)" stroke="#e69520"/>
+  <use xlink:href="#star" x="29" y="12" fill="url(#gold)" stroke="#e69520"/>
+  <use xlink:href="#star" x="48" y="12" fill="url(#gold)" stroke="#e69520"/>
+  <use xlink:href="#star" x="67" y="12" fill="#93a9bf" fill-opacity=".12" stroke="#93a9bf"/>
+  <use xlink:href="#star" x="86" y="12" fill="#93a9bf" fill-opacity=".12" stroke="#93a9bf"/>
+  <g transform="translate(52 7)">
+    <path class="glint" opacity="0" fill="white" stroke="#ffba32" stroke-width=".6"
+          d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6"/>
+  </g>
+</svg>

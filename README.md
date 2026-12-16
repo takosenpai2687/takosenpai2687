@@ -5,55 +5,53 @@
 </p>
 
 <p align="center">
-  🚧 Building <a href="https://tako-tako.netlify.app/"><strong>TakoTako</strong></a> for the games I play.
+  🐙 Built <a href="https://tako-tako.netlify.app/"><strong>TakoTako</strong></a> for the games I played.
 </p>
 
 <p align="center">
-  📓&nbsp;<a href="https://takosenpai2687.github.io/"><strong>中文博客</strong></a>
-  &nbsp; · &nbsp;
-  📚&nbsp;<a href="https://tako-jp.netlify.app/"><strong>日语学习小站</strong></a><sub>（自用）</sub>
+  📚&nbsp;日本語勉強中 &nbsp;·&nbsp; <a href="https://tako-jp.netlify.app/"><strong>日语学习小站</strong></a><sub>（自用）</sub>
 </p>
 
 <div align="center">
 <table>
   <tr>
-    <td align="center">💰&nbsp;创收<br>★★★★★</td>
-    <td width="1200" align="center">
-      <img height="24" alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB">
-      <img height="24" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-237A59?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white">
-      <img height="24" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
-      <img height="24" alt="Tailwind" src="https://img.shields.io/badge/Tailwind-087F98?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white">
-      <img height="24" alt="Node.js" src="https://img.shields.io/badge/Node.js-397536?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
+    <td align="center"><strong>💰&nbsp;创收</strong><br><img width="96" src="./assets/stars-5.svg" alt="★★★★★"></td>
+    <td align="center">
+      <img align="middle" height="24" alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB">&ensp;
+      <img align="middle" height="24" alt="Vue.js" src="https://img.shields.io/badge/Vue.js-237A59?style=flat-square&amp;logo=vuedotjs&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Tailwind" src="https://img.shields.io/badge/Tailwind-087F98?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Node.js" src="https://img.shields.io/badge/Node.js-397536?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
     </td>
   </tr>
   <tr>
-    <td align="center">🍚&nbsp;吃饭<br>★★★★☆</td>
-    <td width="1200" align="center">
-      <img height="24" alt="Java" src="https://img.shields.io/badge/Java-BD510A?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
-      <img height="24" alt="Spring" src="https://img.shields.io/badge/Spring-408328?style=flat-square&amp;logo=spring&amp;logoColor=white">
-      <img height="24" alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=mysql&amp;logoColor=white">
-      <img height="24" alt="Docker" src="https://img.shields.io/badge/Docker-1264D5?style=flat-square&amp;logo=docker&amp;logoColor=white">
-      <img height="24" alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=181818">
-      <img height="24" alt="Playwright" src="https://img.shields.io/badge/Playwright-207D43?style=flat-square">
+    <td align="center"><strong>🍚&nbsp;吃饭</strong><br><img width="96" src="./assets/stars-4.svg" alt="★★★★☆"></td>
+    <td align="center">
+      <img align="middle" height="24" alt="Java" src="https://img.shields.io/badge/Java-BD510A?style=flat-square&amp;logo=openjdk&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Spring" src="https://img.shields.io/badge/Spring-408328?style=flat-square&amp;logo=spring&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=mysql&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Docker" src="https://img.shields.io/badge/Docker-1264D5?style=flat-square&amp;logo=docker&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=181818">&ensp;
+      <img align="middle" height="24" alt="Playwright" src="https://img.shields.io/badge/Playwright-207D43?style=flat-square">
     </td>
   </tr>
   <tr>
-    <td align="center">🏄&nbsp;划水<br>★★★☆☆</td>
-    <td width="1200" align="center">
-      <img height="24" alt="Python" src="https://img.shields.io/badge/Python-306998?style=flat-square&amp;logo=python&amp;logoColor=FFD43B">
-      <img height="24" alt="Aliyun" src="https://img.shields.io/badge/Aliyun-D64400?style=flat-square&amp;logo=alibabacloud&amp;logoColor=white">
-      <img height="24" alt="Cloudflare R2" src="https://img.shields.io/badge/Cloudflare_R2-E85D04?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">
-      <img height="24" alt="Google Analytics" src="https://img.shields.io/badge/Google_Analytics-AA5800?style=flat-square&amp;logo=googleanalytics&amp;logoColor=FFFFFF">
+    <td align="center"><strong>🏄&nbsp;划水</strong><br><img width="96" src="./assets/stars-3.svg" alt="★★★☆☆"></td>
+    <td align="center">
+      <img align="middle" height="24" alt="Python" src="https://img.shields.io/badge/Python-306998?style=flat-square&amp;logo=python&amp;logoColor=FFD43B">&ensp;
+      <img align="middle" height="24" alt="Aliyun" src="https://img.shields.io/badge/Aliyun-D64400?style=flat-square&amp;logo=alibabacloud&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Cloudflare R2" src="https://img.shields.io/badge/Cloudflare_R2-E85D04?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Google Analytics" src="https://img.shields.io/badge/Google_Analytics-AA5800?style=flat-square&amp;logo=googleanalytics&amp;logoColor=FFFFFF">
     </td>
   </tr>
   <tr>
-    <td align="center">🌀&nbsp;抽象<br>★★☆☆☆</td>
-    <td width="1200" align="center">
-      <img height="24" alt="Three.js" src="https://img.shields.io/badge/Three.js-111111?style=flat-square&amp;logo=threedotjs&amp;logoColor=white">
-      <img height="24" alt="Unity" src="https://img.shields.io/badge/Unity-41454A?style=flat-square&amp;logo=unity&amp;logoColor=white">
-      <img height="24" alt="Unreal Engine" src="https://img.shields.io/badge/Unreal_Engine-12213B?style=flat-square&amp;logo=unrealengine&amp;logoColor=white">
-      <img height="24" alt="Figma" src="https://img.shields.io/badge/Figma-863DCA?style=flat-square&amp;logo=figma&amp;logoColor=white">
-      <img height="24" alt="ComfyUI" src="https://img.shields.io/badge/ComfyUI-1466AC?style=flat-square">
+    <td align="center"><strong>🌀&nbsp;抽象</strong><br><img width="96" src="./assets/stars-2.svg" alt="★★☆☆☆"></td>
+    <td align="center">
+      <img align="middle" height="24" alt="Three.js" src="https://img.shields.io/badge/Three.js-111111?style=flat-square&amp;logo=threedotjs&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Unity" src="https://img.shields.io/badge/Unity-41454A?style=flat-square&amp;logo=unity&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Unreal Engine" src="https://img.shields.io/badge/Unreal_Engine-12213B?style=flat-square&amp;logo=unrealengine&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="Figma" src="https://img.shields.io/badge/Figma-863DCA?style=flat-square&amp;logo=figma&amp;logoColor=white">&ensp;
+      <img align="middle" height="24" alt="ComfyUI" src="https://img.shields.io/badge/ComfyUI-1466AC?style=flat-square">
     </td>
   </tr>
 </table>
