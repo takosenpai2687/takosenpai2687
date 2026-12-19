@@ -1,4 +1,6 @@
-<img width="100%" src="./assets/tako.svg" alt="🐙 Tako Senpai — Casual web developer. Coding for fun.">
+<p align="center">
+  <img width="640" src="./assets/tako.svg" alt="🐙 Tako Senpai — Casual web developer. Coding for fun.">
+</p>
 
 <p align="center">
   🌳 <em>Knows how to invert a binary tree</em> &nbsp; (ง๑&nbsp;•̀_•́)ง
