@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="32" viewBox="0 0 73 32" role="img">
+  <title>SQL</title>
+  <rect y="2" width="73" height="28" rx="14" fill="#336791"/>
+  <g transform="translate(19 11)" fill="none" stroke="white" stroke-width="1.5"><ellipse rx="6.5" ry="2.5"/><path d="M-6.5 0v10a6.5 2.5 0 0 0 13 0V0M-6.5 5a6.5 2.5 0 0 0 13 0"/></g>
+  <text x="33" y="20.5" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" textLength="28" lengthAdjust="spacingAndGlyphs">SQL</text>
+</svg>

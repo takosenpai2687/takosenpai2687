@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96" height="23" viewBox="0 0 96 23">
-  <title>3 / 5</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="34" viewBox="60 0 400 34">
+  <title>划水 · 3 / 5</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .glint { animation: twinkle 8s 2.8s ease-in-out infinite }
@@ -10,21 +10,35 @@
     }
   </style>
   <defs>
-    <linearGradient id="gold" x2=".25" y2="1">
-      <stop stop-color="#fff19a"/>
-      <stop offset=".55" stop-color="#ffcb42"/>
-      <stop offset="1" stop-color="#ff962c"/>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#fff9ad"/>
+      <stop offset=".48" stop-color="#ffda50"/>
+      <stop offset="1" stop-color="#ff962d"/>
     </linearGradient>
-    <path id="star" stroke-linejoin="round" stroke-width="1.25"
-          d="M0-8 2.5-2.8 8-2 4 2 5 7 0 4.4-5 7-4 2-8-2-2.5-2.8Z"/>
+    <path id="star" stroke-linejoin="round" stroke-width="1"
+      d="M-1.35-7.2Q0-9.7 1.35-7.2L3.1-3.6 7-3Q9.7-2.6 7.8-.6L5 2.15 5.65 6.05Q6.1 8.8 3.65 7.5L0 5.6-3.65 7.5Q-6.1 8.8-5.65 6.05L-5 2.15-7.8-.6Q-9.7-2.6-7-3L-3.1-3.6Z"/>
+    <g id="lit">
+      <use xlink:href="#star" y=".7" fill="#e47927"/>
+      <use xlink:href="#star" fill="url(#gold)" stroke="#ee9627"/>
+      <path d="M0 0 0-7.8 3.1-3.6ZM0 0-5 2.15-7.8-.8Z" fill="#fff" opacity=".45"/>
+      <path d="M0 0 5 2.15 5.1 6.9ZM0 0-4.8 7 0 5.6Z" fill="#ef721e" opacity=".35"/>
+      <path d="M-5.7-1.7l3.5-.55L-.65-5.5" fill="none" stroke="#fffddd" stroke-width="1.25" stroke-linecap="round"/>
+    </g>
+    <use id="empty" xlink:href="#star" fill="#ded7fa" stroke="#b8abe3"/>
   </defs>
-  <use xlink:href="#star" x="10" y="12" fill="url(#gold)" stroke="#e69520"/>
-  <use xlink:href="#star" x="29" y="12" fill="url(#gold)" stroke="#e69520"/>
-  <use xlink:href="#star" x="48" y="12" fill="url(#gold)" stroke="#e69520"/>
-  <use xlink:href="#star" x="67" y="12" fill="#93a9bf" fill-opacity=".12" stroke="#93a9bf"/>
-  <use xlink:href="#star" x="86" y="12" fill="#93a9bf" fill-opacity=".12" stroke="#93a9bf"/>
-  <g transform="translate(52 7)">
-    <path class="glint" opacity="0" fill="white" stroke="#ffba32" stroke-width=".6"
-          d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6"/>
+  <path d="M62 17H165M355 17H458" stroke="#b5a7e5" stroke-opacity=".45"/>
+  <path d="M165 12l4 5-4 5-4-5zM355 12l4 5-4 5-4-5z" fill="#b7a2ee"/>
+  <rect x="179" y="2" width="162" height="30" rx="15" fill="#f2efff"/>
+  <text x="191" y="22" font-family="Segoe UI Emoji,Apple Color Emoji,Microsoft YaHei,sans-serif" font-size="14" font-weight="bold" fill="#50417d">🏄 划水</text>
+  <g transform="translate(256 16.6) scale(.88)">
+    <use xlink:href="#lit" x="0" y="0"/>
+    <use xlink:href="#lit" x="21" y="0"/>
+    <use xlink:href="#lit" x="42" y="0"/>
+    <use xlink:href="#empty" x="63" y="0"/>
+    <use xlink:href="#empty" x="84" y="0"/>
+    <g transform="translate(47 -5)">
+      <path class="glint" opacity="0" fill="white" stroke="#ffbf44" stroke-width=".55"
+        d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6"/>
+    </g>
   </g>
 </svg>

@@ -5,7 +5,7 @@
     text { font-family: "Trebuchet MS", "Segoe UI", sans-serif }
     @media (prefers-color-scheme: dark) {
       .name { fill: #f3fcff }
-      .accent { fill: #8af6e1 }
+      .accent { fill: #d7caff }
       .intro { fill: #d6f5ff }
     }
     @media (prefers-reduced-motion: no-preference) {
@@ -32,22 +32,22 @@
   </style>
   <defs>
     <linearGradient id="skin" x2=".25" y2="1">
-      <stop stop-color="#ffbc87"/><stop offset=".46" stop-color="#ff8279"/><stop offset="1" stop-color="#ea4674"/>
+      <stop stop-color="#eee6ff"/><stop offset=".46" stop-color="#c6bdff"/><stop offset="1" stop-color="#9485ec"/>
     </linearGradient>
     <linearGradient id="lid" x2=".3" y2="1">
-      <stop stop-color="#415d80"/><stop offset="1" stop-color="#213353"/>
+      <stop stop-color="#64609a"/><stop offset="1" stop-color="#39365e"/>
     </linearGradient>
     <g id="bubble">
-      <circle r="8" fill="#abfffa" fill-opacity=".06" stroke="#29b6c7" stroke-opacity=".6"/>
-      <path d="M-5 0Q-5-4-1-5" fill="none" stroke="#65d7d3" stroke-width="1.6" stroke-linecap="round"/>
+      <circle r="8" fill="#abfffa" fill-opacity=".06" stroke="#9584dc" stroke-opacity=".6"/>
+      <path d="M-5 0Q-5-4-1-5" fill="none" stroke="#c1acff" stroke-width="1.6" stroke-linecap="round"/>
     </g>
-    <path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#ffb345"/>
+    <path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#ffbb58"/>
     <path id="minnow" d="M-15 0Q-3-10 9-2L16-7L15 6L9 2Q-3 10-15 0"/>
     <path id="kelp" d="M0 0Q-34-31-24-67Q-10-55-8-34Q-8-79 12-92Q20-66 5-27Q14-51 33-55Q31-26 0 0"/>
   </defs>
   <g>
-    <path fill="#47d9ca" opacity=".13" d="M614 141C574 74 658 15 741 22S907 94 880 179S782 248 708 253S556 223 614 141Z"/>
-    <g fill="#2abbb9" opacity=".65">
+    <path fill="#a9a5ff" opacity=".13" d="M614 141C574 74 658 15 741 22S907 94 880 179S782 248 708 253S556 223 614 141Z"/>
+    <g fill="#9483df" opacity=".65">
       <g class="fish">
         <use xlink:href="#minnow" transform="translate(553 63) rotate(-9)"/>
         <use xlink:href="#minnow" transform="translate(591 45) scale(.72)"/>
@@ -69,9 +69,9 @@
       <use xlink:href="#bubble" transform="translate(493 104) scale(.68)"/>
     </g>
     <!-- Nameplate -->
-    <text x="83" y="143" font-size="72" font-weight="800" letter-spacing="-3" class="name" fill="#183753">Tako <tspan class="accent" fill="#008581">Senpai</tspan></text>
+    <text x="83" y="143" font-size="72" font-weight="800" letter-spacing="-3" class="name" fill="#35335c">Tako <tspan class="accent" fill="#7061bc">Senpai</tspan></text>
     <text x="88" y="185" textLength="374" lengthAdjust="spacingAndGlyphs" font-size="22" class="intro" fill="#456078">Casual web developer. Coding for fun.</text>
-    <rect class="cursor" x="470" y="166" width="10" height="23" rx="2" fill="#ff9781"/>
+    <rect class="cursor" x="470" y="166" width="10" height="23" rx="2" fill="#f394b6"/>
     <g class="spark">
       <use xlink:href="#star" x="86" y="71"/><use xlink:href="#star" x="521" y="124"/>
       <use xlink:href="#star" x="849" y="79"/><use xlink:href="#star" x="600" y="211"/>
@@ -79,25 +79,25 @@
     <use xlink:href="#star" transform="translate(828 63) scale(.58)"/>
     <!-- Headphones, mantle and tentacles -->
     <g transform="translate(731 141)">
-      <g class="float" stroke="#101e39" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <g class="float" stroke="#39345f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
         <path d="M-83-8C-91-125 81-128 82-9" fill="none" stroke-width="14"/>
-        <path d="M-82-15C-84-122 80-119 82-15" fill="none" stroke="#74ece2" stroke-width="4"/>
-        <rect x="-92" y="-26" width="32" height="52" rx="15" fill="#51dacf"/>
+        <path d="M-82-15C-84-122 80-119 82-15" fill="none" stroke="#ffe6c4" stroke-width="4"/>
+        <rect x="-92" y="-26" width="32" height="52" rx="15" fill="#ffdaaa"/>
         <path fill="url(#skin)" d="M-70 22C-94-110 83-111 73 8Q70 27 81 38C104 57 105 17 122 29C144 46 108 91 71 69C89 99 52 107 33 79Q8 111-15 81Q-48 104-61 75C-111 99-139 45-119 38Q-108 33-100 48Q-80 65-70 22Z"/>
-        <path d="M-54-36q10-17 29-21" stroke="#ffdac1" stroke-width="9" fill="none"/>
-        <circle cx="-11" cy="-60" r="4" stroke="none" fill="#ffdac1"/>
-        <g transform="translate(-14 1)" fill="#14203a" stroke="none">
+        <path d="M-54-36q10-17 29-21" stroke="#fffaff" stroke-width="9" fill="none"/>
+        <circle cx="-11" cy="-60" r="4" stroke="none" fill="#fffaff"/>
+        <g transform="translate(-14 1)" fill="#38284c" stroke="none">
           <g class="eye"><ellipse cx="-33" rx="7" ry="11"/><ellipse cx="33" rx="7" ry="11"/>
             <circle cx="-35" cy="-4" r="2.5" fill="white"/><circle cx="31" cy="-4" r="2.5" fill="white"/>
           </g>
-          <ellipse cx="-45" cy="14" rx="10" ry="5" fill="#f04869"/><ellipse cx="46" cy="14" rx="10" ry="5" fill="#f04869"/>
+          <ellipse cx="-45" cy="14" rx="10" ry="5" fill="#ff99c0"/><ellipse cx="46" cy="14" rx="10" ry="5" fill="#ff99c0"/>
           <path d="M-8 10q8 12 16 0" stroke="#311f38" stroke-width="4" fill="none"/>
         </g>
-        <rect x="59" y="-27" width="33" height="56" rx="15" fill="#273b60"/>
-        <rect x="72" y="-22" width="22" height="46" rx="11" fill="#64e9da" stroke-width="4"/>
-        <path d="M83-10V9" stroke="#168da2"/>
-        <path class="arm" d="M76 50Q49 21 24 55Q18 72 42 68L59 66" fill="#ff8c80"/>
-        <path fill="#74d8df" d="M-112 72H53Q53 85 42 85H-104Z"/>
+        <rect x="59" y="-27" width="33" height="56" rx="15" fill="#655898"/>
+        <rect x="72" y="-22" width="22" height="46" rx="11" fill="#ffe1ac" stroke-width="4"/>
+        <path d="M83-8V7" stroke="#bb7757"/>
+        <path class="arm" d="M76 50Q49 21 24 55Q18 72 42 68L59 66" fill="#d8caff"/>
+        <path fill="#bab6ff" d="M-112 72H53Q53 85 42 85H-104Z"/>
         <path fill="url(#lid)" d="M-106 73L-119 31Q-121 24-113 24H-12Q-5 24-3 31L9 73Z"/>
         <path transform="translate(2 7)" d="M-72 35l-9 8 12 7m23-15 12 8-9 7m-13-19-4 23" stroke="#91fbea" stroke-width="4" fill="none"/>
       </g>
