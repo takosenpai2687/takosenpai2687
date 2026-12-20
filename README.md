@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  🌳 <em>Knows how to invert a binary tree</em> &nbsp; (ง๑&nbsp;•̀_•́)ง
+  🌳 <em>Knows how to invert a binary tree</em>
 <br>
   🐙 Built <a href="https://tako-tako.netlify.app/"><strong>TakoTako</strong></a> for the games I played.
 <br>
-  📚&nbsp;日本語勉強中 &nbsp;·&nbsp; <a href="https://tako-jp.netlify.app/"><strong>日语学习小站</strong></a><sub>（自用）</sub>
+  📚日本語勉強中&nbsp;(ง๑&nbsp;•̀_•́)ง·<a href="https://tako-jp.netlify.app/"><strong>日语学习小站（自用）</strong></a>
 </p>
 
 <div align="center">
