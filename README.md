@@ -51,9 +51,10 @@
 <p align="center">
   <a href="https://github-stats-extended.vercel.app/api?username=takosenpai2687&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=00000000&amp;title_color=7061bc&amp;icon_color=dc7199&amp;text_color=405973&amp;hide_border=true&amp;border_radius=14"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=takosenpai2687&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=00000000&amp;title_color=d7caff&amp;icon_color=ffaaca&amp;text_color=d6f5ff&amp;hide_border=true&amp;border_radius=14">
-    <img width="33.63%" src="https://github-stats-extended.vercel.app/api?username=takosenpai2687&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=00000000&amp;title_color=7061bc&amp;icon_color=dc7199&amp;text_color=405973&amp;hide_border=true&amp;border_radius=14" alt="Tako's GitHub Stats"></picture></a><picture>
+    <img width="280" src="https://github-stats-extended.vercel.app/api?username=takosenpai2687&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=00000000&amp;title_color=7061bc&amp;icon_color=dc7199&amp;text_color=405973&amp;hide_border=true&amp;border_radius=14" alt="Tako's GitHub Stats"></picture></a>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/takosenpai2687/takosenpai2687/output/github-contribution-grid-snake-dark.svg">
-    <img width="64.37%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/takosenpai2687/takosenpai2687/output/github-contribution-grid-snake.svg">
+    <img width="536" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/takosenpai2687/takosenpai2687/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
